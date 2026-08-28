@@ -1,0 +1,23 @@
+import React from 'react';
+import Hero from '@/components/Hero';
+import FeaturesGrid from '@/components/FeaturesGrid';
+import FAQAccordion from '@/components/FAQAccordion';
+import FloatingWhatsAppButton from '@/components/FloatingWhatsAppButton';
+import { Inter } from 'next/font/google';
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+
+export default function HomePage() {
+  return (
+    <main className={`${inter.variable} font-sans bg-black text-white min-h-screen`}>
+      <Hero />
+      <section className="py-16 px-4 md:px-8 lg:px-16">
+        <FeaturesGrid />
+      </section>
+      <section className="py-16 px-4 md:px-8 lg:px-16 bg-gray-900">
+        <FAQAccordion />
+      </section>
+      <FloatingWhatsAppButton />
+    </main>
+  );
+}
