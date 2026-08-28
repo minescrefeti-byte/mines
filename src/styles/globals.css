@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom color for Royal Blue */
+@layer utilities {
+  .text-royal { @apply text-[#2563eb]; }
+  .bg-royal { @apply bg-[#2563eb]; }
+}
