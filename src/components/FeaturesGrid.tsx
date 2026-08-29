@@ -1,5 +1,5 @@
 import React from 'react';
-import { Coffee, Utensils, MapPin, Clock } from 'lucide-react';
+import { Dumbbell, Apple, UserCheck, BarChart2 } from 'lucide-react';
 
 interface Feature {
   icon: React.ReactNode;
@@ -9,24 +9,24 @@ interface Feature {
 
 const features: Feature[] = [
   {
-    icon: <Coffee className="w-8 h-8 text-royal" />, // #2563eb via custom class
-    title: 'Café Especial',
-    description: 'Grãos selecionados e torra artesanal para um sabor incomparável.',
+    icon: <Dumbbell className="w-8 h-8 text-royal" />, 
+    title: 'Planos de Treino',
+    description: 'Rotinas estruturadas para todos os níveis, com vídeos demonstrativos.',
   },
   {
-    icon: <Utensils className="w-8 h-8 text-royal" />, 
-    title: 'Menu Variado',
-    description: 'Pratos típicos gaúchos e opções internacionais preparados com excelência.',
+    icon: <Apple className="w-8 h-8 text-royal" />, 
+    title: 'Planos de Dieta',
+    description: 'Refeições balanceadas e adaptadas ao seu objetivo e restrições.',
   },
   {
-    icon: <MapPin className="w-8 h-8 text-royal" />, 
-    title: 'Localização Central',
-    description: 'No coração de Porto Alegre, fácil acesso e estacionamento próprio.',
+    icon: <UserCheck className="w-8 h-8 text-royal" />, 
+    title: 'Acompanhamento Profissional',
+    description: 'Suporte direto com treinadores e nutricionistas via chat.',
   },
   {
-    icon: <Clock className="w-8 h-8 text-royal" />, 
-    title: 'Horário Flexível',
-    description: 'Atendimento de segunda a domingo, das 11h às 23h.',
+    icon: <BarChart2 className="w-8 h-8 text-royal" />, 
+    title: 'Resultados Garantidos',
+    description: 'Monitoramento de progresso e ajustes contínuos para evolução constante.',
   },
 ];
 
