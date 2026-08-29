@@ -1,4 +1,5 @@
 import React from 'react';
+import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import FeaturesGrid from '@/components/FeaturesGrid';
 import Pricing from '@/components/Pricing';
@@ -11,7 +12,8 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export default function HomePage() {
   return (
-    <main className={`${inter.variable} font-sans bg-black text-white min-h-screen`}>
+    <main className={`${inter.variable} font-sans bg-white text-black dark:bg-black dark:text-white min-h-screen`}>
+      <Header />
       <Hero />
       <section className="py-16 px-4 md:px-8 lg:px-16">
         <FeaturesGrid />
