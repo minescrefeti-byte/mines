@@ -1,6 +1,8 @@
 import React from 'react';
 import Hero from '@/components/Hero';
 import FeaturesGrid from '@/components/FeaturesGrid';
+import Pricing from '@/components/Pricing';
+import Testimonials from '@/components/Testimonials';
 import FAQAccordion from '@/components/FAQAccordion';
 import FloatingWhatsAppButton from '@/components/FloatingWhatsAppButton';
 import { Inter } from 'next/font/google';
@@ -14,6 +16,8 @@ export default function HomePage() {
       <section className="py-16 px-4 md:px-8 lg:px-16">
         <FeaturesGrid />
       </section>
+      <Pricing />
+      <Testimonials />
       <section className="py-16 px-4 md:px-8 lg:px-16 bg-gray-900">
         <FAQAccordion />
       </section>
