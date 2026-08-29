@@ -8,20 +8,20 @@ interface FAQItem {
 
 const faqData: FAQItem[] = [
   {
-    question: 'Qual é o horário de funcionamento?',
-    answer: 'Atendemos de segunda a domingo, das 11h às 23h, com intervalos para almoço e jantar.',
+    question: 'Como funciona o plano de treinos?',
+    answer: 'Após a compra, você recebe um plano semanal com exercícios detalhados e vídeos explicativos.',
   },
   {
-    question: 'É possível fazer reservas?',
-    answer: 'Sim! Basta clicar no botão de reserva ou entrar em contato via WhatsApp para garantir sua mesa.',
+    question: 'As dietas são personalizadas?',
+    answer: 'Sim, nossa equipe cria cardápios de acordo com seu objetivo, peso, altura e restrições alimentares.',
   },
   {
-    question: 'O restaurante oferece opções vegetarianas?',
-    answer: 'Sim, temos um cardápio diversificado com opções vegetarianas e veganas.',
+    question: 'Preciso de equipamento de academia?',
+    answer: 'Oferecemos opções de treinos com e sem equipamentos, adequados para casa ou academia.',
   },
   {
-    question: 'Qual é a política de entrega?',
-    answer: 'Trabalhamos com entrega própria dentro de Porto Alegre e região metropolitana.',
+    question: 'Como faço o acompanhamento?',
+    answer: 'Você tem acesso a um chat exclusivo com seu treinador e nutricionista para tirar dúvidas e ajustar o plano.',
   },
 ];
 
