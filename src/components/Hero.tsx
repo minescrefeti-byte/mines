@@ -6,8 +6,11 @@ const WHATSAPP_LINK =
 
 export default function Hero() {
   return (
-    <section className="relative flex items-center justify-center min-h-screen bg-gray-950 bg-cover bg-center" style={{ backgroundImage: "url('/hero-bg.jpg')" }}>
-      <div className="absolute inset-0 bg-black opacity-60" />
+    <section
+      className="relative flex items-center justify-center min-h-screen bg-gray-950 bg-cover bg-center"
+      style={{ backgroundImage: "url('/hero-bg.jpg')" }}
+    >
+      <div className="absolute inset-0 bg-black opacity-70" />
       <div className="relative z-10 max-w-2xl text-center px-4">
         <h1 className="text-4xl md:text-5xl font-bold mb-4 text-white">
           Bem‑vindo ao Restaurante Porto Alegre
@@ -19,9 +22,10 @@ export default function Hero() {
           href={WHATSAPP_LINK}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center bg-black hover:bg-gray-800 text-white font-medium py-3 px-6 rounded-full transition-colors duration-200"
+          aria-label="Reserve sua mesa via WhatsApp"
+          className="inline-flex items-center justify-center bg-primary hover:bg-royal text-white font-medium py-3 px-6 rounded-full transition-colors duration-200 transform hover:scale-105"
         >
-          <Phone className="w-5 h-5 mr-2" />
+          <Phone className="w-5 h-5 mr-2 text-royal" />
           Reserve sua mesa agora
         </a>
       </div>
